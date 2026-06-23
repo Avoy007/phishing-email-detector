@@ -1,0 +1,13 @@
+text,label
+"Dear user, click here to verify your account http://fake-bank.com",phishing
+"Your account has been suspended. Login immediately.",phishing
+"Update your password now to avoid closure.",phishing
+"URGENT: Verify your banking information today.",phishing
+"Click the link below to claim your reward.",phishing
+"Your PayPal account requires verification.",phishing
+"Meeting scheduled for tomorrow at 10 AM",safe
+"Please find attached the project report.",safe
+"Let's have lunch together this afternoon.",safe
+"The assignment deadline has been extended.",safe
+"Thank you for your purchase. Your order has shipped.",safe
+"Team meeting will be held in Conference Room A.",safe
